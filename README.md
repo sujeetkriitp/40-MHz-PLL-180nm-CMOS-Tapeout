@@ -1,2 +1,33 @@
 # 40-MHz-PLL-180nm-CMOS-Tapeout
 Designed a PFD-based 40 MHz Phase-Locked Loop in SCL 180nm CMOS technology, implementing PFD, charge pump, loop filter, and ring-VCO, performed pre-layout and post-layout simulations in Cadence Virtuoso, completed full-custom layout and tape-out.
+<img width="1296" height="728" alt="image" src="https://github.com/user-attachments/assets/eeee86df-e463-407b-a17a-0ad9cbe25eca" />
+<img width="1318" height="738" alt="image" src="https://github.com/user-attachments/assets/39f93ebd-d5ce-4c7d-b683-c32b6e6b87c6" />
+<img width="1299" height="733" alt="image" src="https://github.com/user-attachments/assets/1e472bd8-2597-4e4a-a412-56f78c64281e" />
+<img width="1294" height="727" alt="image" src="https://github.com/user-attachments/assets/c4952c9f-8a25-4dea-808a-e6a5f5c110c4" />
+<img width="1289" height="730" alt="image" src="https://github.com/user-attachments/assets/770ac48e-bba4-4f6b-a7db-ebe45e02512f" />
+<img width="1295" height="727" alt="image" src="https://github.com/user-attachments/assets/5f34697b-0fc2-4d6e-ac09-0dfc45e4b9d6" />
+<img width="1282" height="730" alt="image" src="https://github.com/user-attachments/assets/a0a529a1-10a6-471f-88d3-73cbe62bd50a" />
+<img width="1303" height="730" alt="image" src="https://github.com/user-attachments/assets/354bd5c1-c7b5-4d2e-94f8-4c9eb1cac336" />
+<img width="1289" height="733" alt="image" src="https://github.com/user-attachments/assets/6dadbc99-c324-4807-8075-5584aef24917" />
+<img width="1308" height="730" alt="image" src="https://github.com/user-attachments/assets/dc5cc768-9446-4702-83af-cf4d995563b6" />
+<img width="1306" height="743" alt="image" src="https://github.com/user-attachments/assets/c4e88b4f-b16b-4c2a-9e5d-28c0e41cb665" />
+<img width="1283" height="690" alt="image" src="https://github.com/user-attachments/assets/d19aaa77-f55a-4f39-9f59-7e1fc6891b03" />
+<img width="1297" height="730" alt="image" src="https://github.com/user-attachments/assets/4af2694a-6f3d-48ac-b469-e25110dffa16" />
+<img width="1276" height="730" alt="image" src="https://github.com/user-attachments/assets/9df68392-04ee-4c81-a7e5-c8149a3cc6a5" />
+<img width="1276" height="718" alt="image" src="https://github.com/user-attachments/assets/4f46419f-ee14-4b56-ba15-18638445799f" />
+<img width="1274" height="722" alt="image" src="https://github.com/user-attachments/assets/d3f95358-ca6e-477c-8462-0864b7620c20" />
+<img width="1292" height="735" alt="image" src="https://github.com/user-attachments/assets/e2e97951-f884-42ae-988f-a9528b6ff378" />
+<img width="1295" height="728" alt="image" src="https://github.com/user-attachments/assets/747a164f-bdf5-4cbf-9924-433fde96c4c0" />
+<img width="1291" height="726" alt="image" src="https://github.com/user-attachments/assets/97c77310-b5f1-46f3-94bf-69289d3c55ee" />
+<img width="1294" height="726" alt="image" src="https://github.com/user-attachments/assets/20b5978a-43be-4622-ba35-b81e4888b4ca" />
+<img width="1294" height="734" alt="image" src="https://github.com/user-attachments/assets/87541c12-59af-49f5-a9ae-0c2fa0e933a7" />
+<img width="1292" height="722" alt="image" src="https://github.com/user-attachments/assets/e14c8d80-214e-4b26-8522-adcef7b43c0d" />
+<img width="1292" height="734" alt="image" src="https://github.com/user-attachments/assets/f5abb468-ee3c-465b-81ea-28b5a8832299" />
+<img width="1300" height="727" alt="image" src="https://github.com/user-attachments/assets/69722dc0-f361-4e6a-8ad7-13c2dba840b7" />
+<img width="1303" height="729" alt="image" src="https://github.com/user-attachments/assets/639cfe61-7ac9-4c72-8761-6c13b7853a7a" />
+<img width="1293" height="731" alt="image" src="https://github.com/user-attachments/assets/ba3c2fb0-49e9-4d0f-bfff-bb6148bccb64" />
+<img width="1283" height="733" alt="image" src="https://github.com/user-attachments/assets/198d7e65-3399-47ed-b8b2-92bff7bb67aa" />
+<img width="1288" height="732" alt="image" src="https://github.com/user-attachments/assets/ff6d1f51-845c-4cb2-aabb-899ad3e1dbec" />
+<img width="1286" height="724" alt="image" src="https://github.com/user-attachments/assets/ef719a3f-c485-4adc-a9ce-b4cecefd2122" />
+<img width="1289" height="726" alt="image" src="https://github.com/user-attachments/assets/61d8f904-cbd4-4b98-b797-7c9d0871fe5c" />
+<img width="1290" height="719" alt="image" src="https://github.com/user-attachments/assets/efc5eaa8-1ead-4742-b8dc-557c50920a3e" />
